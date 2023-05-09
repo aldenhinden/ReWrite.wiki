@@ -8,6 +8,7 @@ Install needed dependencies by going to the specific directory and then run "npm
 ### Front End
 Start server by going to /src/ui/ then run "ng serve --open"
 - This will start the server then open it in a new tab at localhost:4200
+- Tested Angular version is 15.2.6
 
 ### Back End
 Start back end server by going to /src/backend/ then run "node server.js"
